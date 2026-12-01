@@ -1,0 +1,7 @@
+{
+    "TOKEN": "токен бота",
+    "HOSTNAME": "localhost",
+    "USERNAME": "root",
+    "PASSWD": "",
+    "DB": "mysql"
+}
